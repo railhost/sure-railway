@@ -2,6 +2,7 @@
   "name": "Sure | Self-Hosted Personal Finance (YNAB Alternative)",
   "description": "Maybe fork: budgets, net worth, bank sync. Self-hosted Monarch alternative",
   "category": "Other",
+  "icon": "https://raw.githubusercontent.com/we-promise/sure/5f31a17f585705d471ca35e683414aeb46d28ba1/app/assets/images/logomark-color.svg",
   "services": {
     "1f5d1f2f-284d-4067-958d-994c636a9e45": {
       "name": "Sure",
