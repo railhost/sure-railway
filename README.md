@@ -2,7 +2,7 @@
 
 Run [Sure](https://github.com/we-promise/sure), the open-source personal finance app forked from Maybe, on Railway with Postgres and Redis. A self-hosted alternative to Mint, YNAB and Monarch Money: track bank accounts, budgets, investments and net worth on a server only you control.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/7iZ6Yz?utm_medium=integration&utm_source=template&utm_campaign=sure)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/sure-or-self-hosted-personal-finance-yna?utm_medium=integration&utm_source=template&utm_campaign=sure)
 
 ## What you get
 
