@@ -1,4 +1,4 @@
-# Deploy and Host Sure (Self-Hosted Personal Finance, Maybe Fork) on Railway
+# Deploy and Host Sure (Self-Hosted Personal Finance, YNAB Alternative) on Railway
 
 Sure is an open-source personal finance app, the community fork of Maybe. Track bank accounts, budgets, investments and net worth in one dashboard, import CSVs and statements, and sync banks. It is a self-hosted alternative to Mint, YNAB and Monarch Money, so your financial data stays on a server you control.
 
