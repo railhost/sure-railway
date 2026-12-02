@@ -2,6 +2,8 @@
 
 Sure is an open-source personal finance app, the community fork of Maybe. Track bank accounts, budgets, investments and net worth in one dashboard, import CSVs and statements, and sync banks. It is a self-hosted alternative to Mint, YNAB and Monarch Money, so your financial data stays on a server you control.
 
+![The Sure dashboard: cashflow, net worth, spending and the AI assistant](https://raw.githubusercontent.com/we-promise/sure/5f31a17f585705d471ca35e683414aeb46d28ba1/docs/screenshots/dashboard-dark.webp)
+
 ## About Hosting Sure
 
 This template runs the official Sure image with Postgres and Redis on Railway's private network, each with its own volume.
