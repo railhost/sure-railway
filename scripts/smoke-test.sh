@@ -95,7 +95,8 @@ token="$(csrf /sessions/new)"
 curl -sS -o "$WORK/discard" -b "$JAR" -c "$JAR" -F "authenticity_token=$token" -F "user[email]=stranger@example.com" \
   -F "user[password]=Stranger-Pass-123!" -F "user[password_confirmation]=Stranger-Pass-123!" "$BASE/registration"
 [ "$(psql "select count(*) from users")" = 1 ] || fail "a stranger could sign up"
-[ "$(psql "select role from users where email = '$EMAIL'")" = super_admin ] || fail "the admin is not a super_admin"
+# The only user (checked above). Sure 2026.11 encrypts emails, so don't filter by email in SQL.
+[ "$(psql "select role from users")" = super_admin ] || fail "the admin is not a super_admin"
 
 echo "== login"
 result="$(login wrong-password-123)"
